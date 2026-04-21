@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>M</title>
+
+<link rel="stylesheet" href="CSS/styles.css">
+
+</head>
+
+<body>
+
+<div class="container">
+    <div class="letter" onclick="mostrarMensaje()">M</div>
+
+    <div id="mensaje" class="message">
+        <p>No sé en qué momento pasó...</p>
+        <p>pero hay algo en ti que me encanta.</p>
+        <p>Tu forma de ser, tu manera de pensar,</p>
+        <p>la forma en la que ves las cosas...</p>
+        <p>todo en ti tiene algo especial.</p>
+        <p>Y aunque nunca lo sepas:</p>
+        <p class="final">me gustas más de lo que debería.</p>
+    </div>
+
+    <div id="finalMsg" class="final-message">
+        Para ti, M 💖
+    </div>
+</div>
+
+<audio id="music" loop>
+    <source src="Musica/imu.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+function mostrarMensaje() {
+    document.getElementById("mensaje").classList.add("show");
+    document.getElementById("music").play();
+
+    // ahora aparece cuando TODO el texto ya terminó
+    setTimeout(() => {
+        document.getElementById("finalMsg").classList.add("show-final");
+    }, 16000);
+}
+</script>
+
+</body>
+</html>
